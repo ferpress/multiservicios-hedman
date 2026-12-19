@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import {
   buildWhatsAppUrl,
   calculateAreaSquareMeters,
@@ -43,7 +44,7 @@ test("WhatsApp request includes technical and contact details but no prices", ()
     {
       service: "windows",
       serviceLabel: "Ventanas a Medida",
-      clientPhone: "+507 6000-0000",
+      clientPhone: "+507 6123-4567",
       email: "ana@example.com",
       address: "San Miguelito",
       description: "Ventana corrediza, vidrio templado",
@@ -69,7 +70,7 @@ test("Apps Script payload has only approved customer, item, and email fields", (
       quantity: 2,
       description: "Ventana corrediza, vidrio templado",
       name: "Ana",
-      clientPhone: "+507 6000-0000",
+      clientPhone: "+507 6123-4567",
       email: "ana@example.com",
       address: "San Miguelito",
       locationLabel: "San Miguelito",
@@ -78,7 +79,7 @@ test("Apps Script payload has only approved customer, item, and email fields", (
   );
 
   assert.equal(payload.cliente, "Ana");
-  assert.equal(payload.telefono, "+507 6000-0000");
+  assert.equal(payload.telefono, "+507 6123-4567");
   assert.equal(payload.ubicacion, "San Miguelito");
   assert.equal(payload.correo, "ana@example.com");
   assert.deepEqual(payload.items, [
@@ -98,7 +99,7 @@ test("Apps Script payload has only approved customer, item, and email fields", (
 test("download and WhatsApp payloads do not request seller email", () => {
   const project = {
     name: "Ana",
-    clientPhone: "+507 6000-0000",
+    clientPhone: "+507 6123-4567",
     address: "San Miguelito",
     locationLabel: "San Miguelito",
     email: "ana@example.com",
@@ -211,4 +212,17 @@ test("kitchen linear measurements include base and upper cabinets", () => {
 test("welding area accounts for dimensions and quantity", () => {
   assert.equal(calculateWeldingArea(2, 1.5, 3), 9);
   assert.equal(calculateWeldingArea(0, 1.5, 3), null);
+});
+
+test("quote form does not preselect a service or fake dimensions", () => {
+  const html = readFileSync(
+    new URL("../cotizacion.html", import.meta.url),
+    "utf8",
+  );
+  assert.match(
+    html,
+    /<input\s+type="radio"\s+name="service"\s+value="windows"\s+required\s*\/>/,
+  );
+  assert.match(html, /name="width"[\s\S]*?placeholder="1\.50"/);
+  assert.match(html, /name="height"[\s\S]*?placeholder="1\.20"/);
 });

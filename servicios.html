@@ -87,10 +87,38 @@
         </button>
         <div id="primary-menu" class="nav-menu">
           <a class="nav-link" href="index.html">Inicio</a>
-          <a class="nav-link" href="servicios.html" aria-current="page"
-            >Servicios</a
-          >
+          <div class="nav-dropdown">
+            <button
+              id="services-menu-toggle"
+              class="nav-link nav-dropdown-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="services-submenu"
+              aria-current="page"
+            >
+              Servicios <span aria-hidden="true">⌄</span>
+            </button>
+            <div id="services-submenu" class="nav-submenu" hidden>
+              <a class="nav-submenu-link" href="#aluminio"
+                >Ventanas y puertas de aluminio</a
+              >
+              <a class="nav-submenu-link" href="#banos"
+                >Puertas templadas y baños</a
+              >
+              <a class="nav-submenu-link" href="#mobiliario"
+                >Cocinas y clósets</a
+              >
+              <a class="nav-submenu-link" href="#servicio-herreria"
+                >Herrería y soldadura</a
+              >
+              <a class="nav-submenu-link" href="#services-grid"
+                >Ver todos los servicios</a
+              >
+            </div>
+          </div>
+          <a class="nav-link" href="proyectos.html">Proyectos</a>
           <a class="nav-link" href="nosotros.html">Nosotros</a>
+          <a class="nav-link" href="cotizacion.html">Contacto</a>
           <a class="button button-primary nav-cta" href="cotizacion.html"
             >Solicitar cotización <span aria-hidden="true">↗</span></a
           >
@@ -100,17 +128,97 @@
     <main id="contenido">
       <section class="page-hero">
         <div class="container page-hero-inner">
-          <p class="eyebrow">
-            <span class="eyebrow-line"></span> Soluciones para cada espacio
-          </p>
-          <h1>Servicios diseñados <span>a tu medida.</span></h1>
-          <p>
-            Fabricamos, instalamos y adaptamos cada solución a las dimensiones y
-            necesidades de tu proyecto.
-          </p>
-          <a class="button button-primary" href="cotizacion.html"
-            >Cuéntanos qué necesitas <span aria-hidden="true">↗</span></a
-          >
+          <p class="breadcrumb">Inicio / Servicios / <strong>Aluminio y Vidrio</strong></p>
+        </div>
+      </section>
+      <section class="section service-detail-section" id="aluminio" aria-labelledby="aluminum-title">
+        <div class="container">
+          <div class="service-detail-layout">
+            <div class="service-detail-copy">
+              <p class="eyebrow">Sistemas arquitectónicos · Panamá</p>
+              <h1 id="aluminum-title">Ventanas y puertas corredizas de aluminio</h1>
+              <p class="service-detail-lead">
+                Fabricación e instalación de ventanas arquitectónicas y sistemas corredizos europeos.
+              </p>
+              <div class="technical-grid compact">
+                <article class="technical-card"><h3>Ventanas corredizas</h3><p>Dos, tres o cuatro hojas.</p></article>
+                <article class="technical-card"><h3>Vidrio templado</h3><p>Claro, bronce y laminado.</p></article>
+                <article class="technical-card"><h3>Perfil Europa</h3><p>Configuración según proyecto.</p></article>
+                <article class="technical-card"><h3>Mallas antimosquitos</h3><p>Opciones de protección según la configuración de la ventana.</p></article>
+              </div>
+              <p class="eyebrow glass-title">Acabados y tonos de vidrio</p>
+              <div class="technical-grid glass-grid" aria-label="Muestras de vidrio">
+                <div class="glass-sample" style="--glass-color: #dcecf0"><strong>Vidrio claro</strong></div>
+                <div class="glass-sample" style="--glass-color: #9a7458"><strong>Vidrio bronce</strong></div>
+                <div class="glass-sample" style="--glass-color: #aab9bd"><strong>Vidrio templado</strong></div>
+                <div class="glass-sample" style="--glass-color: #edf0ef"><strong>Vidrio laminado</strong></div>
+              </div>
+              <div class="service-detail-actions">
+                <a class="button button-primary" href="cotizacion.html?servicio=Ventanas%20de%20aluminio%20y%20vidrio">Cotizar este servicio</a>
+                <a class="button button-outline" href="proyectos.html">Ver galería de proyectos</a>
+              </div>
+            </div>
+            <figure class="service-detail-image">
+              <img src="Plantillas%20Web/recortes/aluminio-ventanas.jpg" alt="Imagen de referencia de puertas y ventanas corredizas de aluminio" loading="lazy" />
+              <figcaption>Imagen referencial de la plantilla</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <section class="section bath-section" id="banos" aria-labelledby="bath-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Puertas templadas y baños</p>
+            <h2 class="section-title" id="bath-title">Divisiones de baño sin marco y herrajes</h2>
+            <p class="section-description">
+              Paños fijos y puertas corredizas selladas y ajustadas para un funcionamiento ordenado.
+            </p>
+          </div>
+          <div class="bath-grid">
+            <article class="bath-card">
+              <h3>Vidrio templado</h3>
+              <p>Configuraciones de paño fijo o puerta según las medidas del baño.</p>
+            </article>
+            <article class="bath-card">
+              <h3>Herrajes inoxidables</h3>
+              <p>Detalles cromados o negros, elegidos según el acabado disponible.</p>
+            </article>
+            <article class="bath-card">
+              <h3>Sellado y ajuste</h3>
+              <p>Aplicación de silicona y revisión del funcionamiento y cierre.</p>
+            </article>
+          </div>
+          <div class="template-image-grid">
+            <figure class="template-image-card">
+              <img src="Plantillas%20Web/recortes/bano-frameless.jpg" alt="Imagen referencial de una división de baño frameless" loading="lazy" />
+              <figcaption>Referencia visual · división de baño</figcaption>
+            </figure>
+            <figure class="template-image-card">
+              <img src="Plantillas%20Web/recortes/puerta-corrediza-vidrio.jpg" alt="Imagen referencial de una puerta corrediza de vidrio" loading="lazy" />
+              <figcaption>Referencia visual · puerta corrediza</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="mobiliario" aria-labelledby="kitchen-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Mobiliario a medida</p>
+            <h2 class="section-title" id="kitchen-title">Cocinas y clósets adaptados al espacio</h2>
+          </div>
+          <div class="furniture-reference-grid">
+            <article class="texture-card">
+              <img class="texture-image" src="Plantillas%20Web/recortes/cocina-referencia.jpg" alt="Imagen de referencia de cocina con muebles de madera y tonos oscuros" loading="lazy" />
+              <h3>Cocinas a medida</h3>
+              <p>Referencia visual de distribución, módulos y acabados.</p>
+            </article>
+            <article class="texture-card">
+              <img class="texture-image" src="Plantillas%20Web/recortes/closet-referencia.jpg" alt="Imagen de referencia de clóset con organizadores de madera" loading="lazy" />
+              <h3>Clósets a medida</h3>
+              <p>Referencia visual de distribución y almacenamiento.</p>
+            </article>
+          </div>
+          <p class="template-disclaimer">Estas imágenes son referencias visuales de las plantillas; no representan proyectos ejecutados por Multiservicios Hedman.</p>
         </div>
       </section>
       <section class="section services-section">
@@ -128,6 +236,79 @@
             class="services-grid"
             aria-live="polite"
           ></div>
+        </div>
+      </section>
+      <section class="section template-reference-section" aria-labelledby="visual-references-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Guía visual</p>
+            <h2 class="section-title" id="visual-references-title">Imágenes de las plantillas</h2>
+            <p class="section-description">
+              Estas fotos son referencias visuales de las plantillas; no muestran trabajos realizados por Hedman ni confirman materiales, cobertura o características comerciales.
+            </p>
+          </div>
+          <div class="template-image-grid">
+            <figure class="template-image-card">
+              <img src="Plantillas%20Web/recortes/servicios-ventanas.jpg" alt="Referencia visual de una ventana corrediza de aluminio" loading="lazy" />
+              <figcaption>Referencia · ventanas de aluminio</figcaption>
+            </figure>
+            <figure class="template-image-card">
+              <img src="Plantillas%20Web/recortes/servicios-puertas-templadas.jpg" alt="Referencia visual de una puerta de vidrio en un interior" loading="lazy" />
+              <figcaption>Referencia · puertas de vidrio</figcaption>
+            </figure>
+            <figure class="template-image-card">
+              <img src="Plantillas%20Web/recortes/servicios-banos.jpg" alt="Referencia visual de una ducha con división de vidrio" loading="lazy" />
+              <figcaption>Referencia · divisiones de baño</figcaption>
+            </figure>
+            <figure class="template-image-card">
+              <img src="Plantillas%20Web/recortes/bano-bisagra.jpg" alt="Referencia visual de una bisagra para puerta de vidrio" loading="lazy" />
+              <figcaption>Referencia · bisagra para vidrio</figcaption>
+            </figure>
+            <figure class="template-image-card">
+              <img src="Plantillas%20Web/recortes/bano-tirador.jpg" alt="Referencia visual de un tirador metálico para vidrio" loading="lazy" />
+              <figcaption>Referencia · tirador metálico</figcaption>
+            </figure>
+            <figure class="template-image-card">
+              <img src="Plantillas%20Web/recortes/bano-corredizo-herraje.jpg" alt="Referencia visual de un herraje corredizo para vidrio" loading="lazy" />
+              <figcaption>Referencia · herraje corredizo</figcaption>
+            </figure>
+            <figure class="template-image-card">
+              <img src="Plantillas%20Web/recortes/portafolio-ventana.jpg" alt="Referencia visual de ventanas de aluminio en una sala" loading="lazy" />
+              <figcaption>Referencia · ventanas panorámicas</figcaption>
+            </figure>
+            <figure class="template-image-card">
+              <img src="Plantillas%20Web/recortes/portafolio-puerta-vidrio.jpg" alt="Referencia visual de divisiones de vidrio en un espacio interior" loading="lazy" />
+              <figcaption>Referencia · divisiones de vidrio</figcaption>
+            </figure>
+            <figure class="template-image-card">
+              <img src="Plantillas%20Web/recortes/portafolio-cocina.jpg" alt="Referencia visual de mobiliario de cocina en madera" loading="lazy" />
+              <figcaption>Referencia · mobiliario de cocina</figcaption>
+            </figure>
+            <figure class="template-image-card">
+              <img src="Plantillas%20Web/recortes/portafolio-bano.jpg" alt="Referencia visual de una división de vidrio para baño" loading="lazy" />
+              <figcaption>Referencia · baño con vidrio</figcaption>
+            </figure>
+            <figure class="template-image-card">
+              <img src="Plantillas%20Web/recortes/portafolio-fachada.jpg" alt="Referencia visual de una fachada con vidrio y aluminio" loading="lazy" />
+              <figcaption>Referencia · fachada de vidrio</figcaption>
+            </figure>
+            <figure class="template-image-card">
+              <img src="Plantillas%20Web/recortes/portafolio-corredizas.jpg" alt="Referencia visual de puertas corredizas de vidrio en una vivienda" loading="lazy" />
+              <figcaption>Referencia · puertas corredizas</figcaption>
+            </figure>
+            <figure class="template-image-card">
+              <img src="Plantillas%20Web/recortes/nosotros-muebles.jpg" alt="Referencia visual de dos personas trabajando en un mueble de madera" loading="lazy" />
+              <figcaption>Referencia · trabajo en mobiliario</figcaption>
+            </figure>
+            <figure class="template-image-card">
+              <img src="Plantillas%20Web/recortes/nosotros-soldadura.jpg" alt="Referencia visual de un trabajo de soldadura en un taller" loading="lazy" />
+              <figcaption>Referencia · trabajo de soldadura</figcaption>
+            </figure>
+            <figure class="template-image-card">
+              <img src="Plantillas%20Web/recortes/nosotros-vidrio.jpg" alt="Referencia visual de una persona trabajando con vidrio" loading="lazy" />
+              <figcaption>Referencia · trabajo con vidrio</figcaption>
+            </figure>
+          </div>
         </div>
       </section>
       <section class="home-cta">
@@ -163,8 +344,26 @@
           ></a
         >
         <div class="footer-links">
-          <a href="index.html">Inicio</a><a href="nosotros.html">Nosotros</a
-          ><a href="cotizacion.html">Cotización</a>
+          <a href="index.html">Inicio</a><a href="proyectos.html">Proyectos</a
+          ><a href="nosotros.html">Nosotros</a
+          ><a href="cotizacion.html">Cotización</a
+          ><a
+            href="https://wa.me/50763173442"
+            target="_blank"
+            rel="noopener noreferrer"
+            >WhatsApp</a
+          ><a
+            href="https://www.instagram.com/ventanas_puertas_hedman/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram</a
+          >
+          <a
+            href="https://www.facebook.com/search/top?q=Ventanas%20y%20Puertas%20Hedman"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Facebook · Ventanas y Puertas Hedman</a
+          >
         </div>
       </div>
       <div class="footer-bottom">

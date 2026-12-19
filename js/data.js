@@ -5,6 +5,7 @@ export const business = {
 
 export const services = [
   {
+    id: "servicio-ventanas",
     name: "Ventanas de aluminio y vidrio",
     description:
       "Fabricación e instalación de ventanas a medida para cada espacio.",
@@ -17,6 +18,7 @@ export const services = [
     ],
   },
   {
+    id: "servicio-puertas",
     name: "Puertas de aluminio y vidrio",
     description:
       "Puertas funcionales y resistentes para viviendas, terrazas y comercios.",
@@ -28,6 +30,7 @@ export const services = [
     ],
   },
   {
+    id: "servicio-banos",
     name: "Puertas y divisiones de baño",
     description: "Soluciones de vidrio y herrajes para duchas y baños.",
     details: [
@@ -37,6 +40,7 @@ export const services = [
     ],
   },
   {
+    id: "servicio-cocinas",
     name: "Muebles de cocina",
     description:
       "Diseño, fabricación e instalación de cocinas adaptadas a tu espacio.",
@@ -49,6 +53,19 @@ export const services = [
     ],
   },
   {
+    id: "servicio-herreria",
+    name: "Herrería y soldadura a medida",
+    description:
+      "Fabricación metálica personalizada para estructuras, portones y proyectos especiales.",
+    details: [
+      "Verjas de seguridad y estructuras a medida.",
+      "Portones y elementos metálicos personalizados.",
+      "Techos y estructuras de acero según el proyecto.",
+      "Acabados con imprimación anticorrosiva o esmalte.",
+    ],
+  },
+  {
+    id: "servicio-muebles",
     name: "Muebles personalizados",
     description:
       "Muebles funcionales diseñados según tus necesidades y dimensiones.",
@@ -60,6 +77,7 @@ export const services = [
     ],
   },
   {
+    id: "servicio-mantenimiento",
     name: "Mantenimiento y reparaciones",
     description:
       "Revisión, ajuste y reemplazo de componentes para puertas y ventanas.",

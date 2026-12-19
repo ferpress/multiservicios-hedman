@@ -90,12 +90,40 @@
         </button>
         <div id="primary-menu" class="nav-menu">
           <a class="nav-link" href="index.html">Inicio</a>
-          <a class="nav-link" href="servicios.html">Servicios</a>
+          <div class="nav-dropdown">
+            <button
+              id="services-menu-toggle"
+              class="nav-link nav-dropdown-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="services-submenu"
+            >
+              Servicios <span aria-hidden="true">⌄</span>
+            </button>
+            <div id="services-submenu" class="nav-submenu" hidden>
+              <a class="nav-submenu-link" href="servicios.html#aluminio"
+                >Ventanas y puertas de aluminio</a
+              >
+              <a class="nav-submenu-link" href="servicios.html#banos"
+                >Puertas templadas y baños</a
+              >
+              <a class="nav-submenu-link" href="servicios.html#mobiliario"
+                >Cocinas y clósets</a
+              >
+              <a class="nav-submenu-link" href="servicios.html#servicio-herreria"
+                >Herrería y soldadura</a
+              >
+              <a class="nav-submenu-link" href="servicios.html#services-grid"
+                >Ver todos los servicios</a
+              >
+            </div>
+          </div>
+          <a class="nav-link" href="proyectos.html">Proyectos</a>
           <a class="nav-link" href="nosotros.html">Nosotros</a>
+          <a class="nav-link" href="cotizacion.html" aria-current="page">Contacto</a>
           <a
             class="button button-primary nav-cta"
             href="cotizacion.html"
-            aria-current="page"
             >Solicitar cotización <span aria-hidden="true">↗</span></a
           >
         </div>
@@ -139,7 +167,6 @@
                       name="service"
                       value="windows"
                       required
-                      checked
                     />
                     <span class="service-card-icon" aria-hidden="true">
                       <svg viewBox="0 0 40 40" fill="none">
@@ -206,7 +233,7 @@
                     <p>Usa los campos o los controles deslizantes.</p>
                   </div>
                   <output id="measure-badge" class="measure-badge"
-                    >Área: 1.80 m²</output
+                    >Medidas por completar</output
                   >
                 </header>
                 <div class="dimension-grid">
@@ -220,8 +247,8 @@
                         min="0.4"
                         max="6"
                         step="0.01"
-                        value="1.50"
                         inputmode="decimal"
+                        placeholder="1.50"
                         required
                       />
                       <span>m</span>
@@ -233,7 +260,7 @@
                       min="0.4"
                       max="6"
                       step="0.01"
-                      value="1.5"
+                      value="0.4"
                       aria-label="Ancho en metros"
                     />
                     <div class="range-limits">
@@ -250,8 +277,8 @@
                         min="0.4"
                         max="3.5"
                         step="0.01"
-                        value="1.20"
                         inputmode="decimal"
+                        placeholder="1.20"
                         required
                       />
                       <span>m</span>
@@ -263,7 +290,7 @@
                       min="0.4"
                       max="3.5"
                       step="0.01"
-                      value="1.2"
+                      value="0.4"
                       aria-label="Alto en metros"
                     />
                     <div class="range-limits">
@@ -502,15 +529,9 @@
                     Zona del proyecto
                     <select class="form-control" name="location" required>
                       <option value="">Selecciona la zona</option>
-                      <option value="center">Panamá Centro</option>
-                      <option value="sanMiguelito">
-                        San Miguelito / Brisas del Golf
-                      </option>
-                      <option value="east">Panamá Este / Tocumen</option>
-                      <option value="west">
-                        Panamá Oeste / Arraiján - Chorrera
-                      </option>
-                      <option value="interior">Interior / Otros</option>
+                      <option value="center">Ciudad de Panamá</option>
+                      <option value="west">Panamá Oeste</option>
+                      <option value="other">Otra zona / por confirmar</option>
                     </select>
                   </label>
                   <label class="installation-toggle">
@@ -546,7 +567,7 @@
                       type="tel"
                       autocomplete="tel"
                       maxlength="24"
-                      placeholder="+507 6000-0000"
+                      placeholder="Tu número de WhatsApp"
                       required
                     />
                   </label>
@@ -558,7 +579,7 @@
                       type="email"
                       autocomplete="email"
                       maxlength="120"
-                      placeholder="correo@ejemplo.com"
+                      placeholder="Correo electrónico"
                     />
                   </label>
                   <label class="quote-field quote-field-full">
@@ -591,8 +612,8 @@
             >
               <div class="quote-preview-header">
                 <p class="eyebrow">Vista previa en vivo</p>
-                <h2 id="preview-title">Ventanas a Medida</h2>
-                <p id="preview-caption">Ajusta las medidas para comenzar.</p>
+                <h2 id="preview-title">Selecciona un servicio</h2>
+                <p id="preview-caption">Completa los datos para enviar tu solicitud.</p>
               </div>
               <div class="quote-visual">
                 <svg
@@ -849,7 +870,7 @@
                       y="342"
                       text-anchor="middle"
                     >
-                      1.50 m
+                      Por indicar
                     </text>
                     <text
                       id="preview-height-label"
@@ -858,16 +879,16 @@
                       text-anchor="middle"
                       transform="rotate(-90 92 163)"
                     >
-                      1.20 m
+                      Por indicar
                     </text>
                   </g>
                 </svg>
               </div>
-              <p id="preview-measure" class="quote-area-note">Área: 1.80 m²</p>
+              <p id="preview-measure" class="quote-area-note">Completa las medidas</p>
               <dl class="quote-request-summary">
                 <div>
                   <dt>Medidas</dt>
-                  <dd id="summary-dimensions">1.50 × 1.20 m</dd>
+                  <dd id="summary-dimensions">Por indicar</dd>
                 </div>
                 <div>
                   <dt>Cantidad</dt>
@@ -932,6 +953,14 @@
                 >
                   Enviar por WhatsApp
                 </button>
+                <a
+                  class="button whatsapp-direct"
+                  href="https://wa.me/50763173442"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Escribir a WhatsApp
+                </a>
                 <p class="quote-action-note">
                   Tus datos técnicos y de contacto se enviarán a Google Apps
                   Script para procesar la solicitud. El PDF no incluye precios;
@@ -974,7 +1003,26 @@
         <div class="footer-links">
           <a href="index.html">Inicio</a>
           <a href="servicios.html">Servicios</a>
+          <a href="proyectos.html">Proyectos</a>
           <a href="nosotros.html">Nosotros</a>
+          <a
+            href="https://wa.me/50763173442"
+            target="_blank"
+            rel="noopener noreferrer"
+            >WhatsApp</a
+          >
+          <a
+            href="https://www.instagram.com/ventanas_puertas_hedman/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram</a
+          >
+          <a
+            href="https://www.facebook.com/search/top?q=Ventanas%20y%20Puertas%20Hedman"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Facebook · Ventanas y Puertas Hedman</a
+          >
         </div>
       </div>
       <div class="footer-bottom">

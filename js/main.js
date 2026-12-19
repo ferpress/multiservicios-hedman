@@ -13,6 +13,7 @@ function renderServices() {
   const cards = visibleServices.map((service, index) => {
     const article = document.createElement("article");
     article.className = "service-card";
+    article.id = service.id;
 
     const number = document.createElement("span");
     number.className = "service-number";
@@ -46,12 +47,24 @@ function renderServices() {
 function setupMobileMenu() {
   const toggle = document.querySelector("#menu-toggle");
   const menu = document.querySelector("#primary-menu");
-  if (!toggle || !menu) return;
+  const servicesToggle = document.querySelector("#services-menu-toggle");
+  const servicesSubmenu = document.querySelector("#services-submenu");
+  const servicesDropdown = servicesToggle
+    ? servicesToggle.closest(".nav-dropdown")
+    : null;
+  if (!toggle || !menu || !servicesToggle || !servicesSubmenu || !servicesDropdown)
+    return;
+
+  const closeServicesSubmenu = () => {
+    servicesToggle.setAttribute("aria-expanded", "false");
+    servicesSubmenu.hidden = true;
+  };
 
   const closeMenu = () => {
     menu.classList.remove("is-open");
     toggle.setAttribute("aria-expanded", "false");
     toggle.setAttribute("aria-label", "Abrir menú");
+    closeServicesSubmenu();
   };
 
   toggle.addEventListener("click", () => {
@@ -61,13 +74,37 @@ function setupMobileMenu() {
     menu.classList.toggle("is-open", !isOpen);
   });
 
+  servicesToggle.addEventListener("click", () => {
+    const isOpen = servicesToggle.getAttribute("aria-expanded") === "true";
+    servicesToggle.setAttribute("aria-expanded", String(!isOpen));
+    servicesSubmenu.hidden = isOpen;
+  });
+
   menu
     .querySelectorAll("a")
     .forEach((link) => link.addEventListener("click", closeMenu));
+
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") closeMenu();
+    if (event.key !== "Escape") return;
+
+    if (!servicesSubmenu.hidden) {
+      closeServicesSubmenu();
+      servicesToggle.focus();
+      return;
+    }
+
+    if (toggle.getAttribute("aria-expanded") === "true") {
+      closeMenu();
+      toggle.focus();
+    }
   });
+
+  document.addEventListener("click", (event) => {
+    if (!servicesDropdown.contains(event.target)) closeServicesSubmenu();
+  });
+
   window.addEventListener("resize", () => {
+    closeServicesSubmenu();
     if (window.matchMedia("(min-width: 800px)").matches) closeMenu();
   });
 }
@@ -77,6 +114,28 @@ function setupYear() {
   if (year) year.textContent = String(new Date().getFullYear());
 }
 
+function setupProjectFilters() {
+  const buttons = [...document.querySelectorAll("[data-project-filter]")];
+  const items = [...document.querySelectorAll("[data-project-category]")];
+  if (!buttons.length || !items.length) return;
+
+  for (const button of buttons) {
+    button.addEventListener("click", () => {
+      const filter = button.dataset.projectFilter;
+      for (const option of buttons) {
+        const active = option === button;
+        option.classList.toggle("is-active", active);
+        option.setAttribute("aria-pressed", String(active));
+      }
+      for (const item of items) {
+        const categories = item.dataset.projectCategory.split(" ");
+        item.hidden = filter !== "todos" && !categories.includes(filter);
+      }
+    });
+  }
+}
+
 renderServices();
 setupMobileMenu();
 setupYear();
+setupProjectFilters();

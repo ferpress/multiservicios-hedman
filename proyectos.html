@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Galería de proyectos de ventanas, puertas de vidrio, baños y mobiliario a medida realizados por Multiservicios Hedman."
+    />
+    <meta name="theme-color" content="#1a222a" />
+    <title>Proyectos | Multiservicios Hedman</title>
+    <link
+      rel="canonical"
+      href="https://ferpress.github.io/multiservicios-hedman/proyectos.html"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_PA" />
+    <meta property="og:title" content="Proyectos | Multiservicios Hedman" />
+    <meta
+      property="og:description"
+      content="Proyectos residenciales y comerciales de aluminio, vidrio y mobiliario a medida."
+    />
+    <meta
+      property="og:url"
+      content="https://ferpress.github.io/multiservicios-hedman/proyectos.html"
+    />
+    <meta
+      property="og:image"
+      content="https://ferpress.github.io/multiservicios-hedman/Logo/social-card.jpg"
+    />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <nav class="navigation container" aria-label="Navegación principal">
+        <a class="brand-link" href="index.html" aria-label="Multiservicios Hedman, inicio">
+          <img
+            src="Logo/Logo%20Hedman.webp"
+            alt="Hedman, puertas y ventanas"
+            width="5130"
+            height="2400"
+          />
+        </a>
+        <button
+          id="menu-toggle"
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-menu"
+          aria-label="Abrir menú"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
+          </svg>
+        </button>
+        <div id="primary-menu" class="nav-menu">
+          <a class="nav-link" href="index.html">Inicio</a>
+          <div class="nav-dropdown">
+            <button
+              id="services-menu-toggle"
+              class="nav-link nav-dropdown-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="services-submenu"
+            >
+              Servicios <span aria-hidden="true">⌄</span>
+            </button>
+            <div id="services-submenu" class="nav-submenu" hidden>
+              <a class="nav-submenu-link" href="servicios.html#aluminio"
+                >Ventanas y puertas de aluminio</a
+              >
+              <a class="nav-submenu-link" href="servicios.html#banos"
+                >Puertas templadas y baños</a
+              >
+              <a class="nav-submenu-link" href="servicios.html#mobiliario"
+                >Cocinas y clósets</a
+              >
+              <a class="nav-submenu-link" href="servicios.html#servicio-herreria"
+                >Herrería y soldadura</a
+              >
+              <a class="nav-submenu-link" href="servicios.html#services-grid"
+                >Ver todos los servicios</a
+              >
+            </div>
+          </div>
+          <a class="nav-link" href="proyectos.html" aria-current="page">Proyectos</a>
+          <a class="nav-link" href="nosotros.html">Nosotros</a>
+          <a class="nav-link" href="cotizacion.html">Contacto</a>
+          <a class="button button-primary nav-cta" href="cotizacion.html">Solicitar cotización</a>
+        </div>
+      </nav>
+    </header>
+    <main id="contenido">
+      <section class="page-hero">
+        <div class="container page-hero-inner">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Trabajos terminados</p>
+          <h1>Proyectos hechos <span>para cada espacio.</span></h1>
+          <p>Ventanas, puertas, divisiones de baño y mobiliario fabricados a medida.</p>
+        </div>
+      </section>
+      <section class="section projects-section" aria-labelledby="gallery-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Fotografías propias</p>
+            <h2 class="section-title" id="gallery-title">Proyectos realizados por Hedman</h2>
+            <p class="section-description">
+              Fotografías reales entregadas para mostrar puertas, vidrio, baños y detalles de acabado.
+            </p>
+          </div>
+          <div class="project-filter" role="group" aria-label="Filtrar proyectos">
+            <button type="button" class="is-active" data-project-filter="todos" aria-pressed="true">Todos</button>
+            <button type="button" data-project-filter="aluminio" aria-pressed="false">Aluminio y vidrio</button>
+            <button type="button" data-project-filter="banos" aria-pressed="false">Baños</button>
+            <button type="button" data-project-filter="acabados" aria-pressed="false">Acabados</button>
+          </div>
+          <div class="projects-grid" id="projects-gallery">
+            <article class="project-card project-item" data-project-category="aluminio">
+              <figure class="project-card-photo">
+                <img src="Proyectos%20reales/imagenes/web/puerta-europa-4-hojas.jpg" alt="Puerta corrediza de cuatro hojas tipo Europa" fetchpriority="high" />
+                <figcaption>Puerta corrediza de cuatro hojas</figcaption>
+              </figure>
+              <details class="real-project-collection">
+                <summary>Ver 9 fotos adicionales de puertas y ventanas</summary>
+                <div class="real-project-collection-grid">
+                  <figure>
+                    <img src="Proyectos%20reales/imagenes/web/puerta-vidrio-exterior.jpg" alt="Puertas corredizas de aluminio y vidrio con acabado oscuro" loading="lazy" />
+                    <figcaption>Puertas corredizas de aluminio y vidrio</figcaption>
+                  </figure>
+                  <figure>
+                    <img src="Proyectos%20reales/imagenes/web/puerta-bronce-4-hojas.jpg" alt="Puerta corrediza de cuatro hojas con vidrio bronce" loading="lazy" />
+                    <figcaption>Puerta corrediza con vidrio bronce</figcaption>
+                  </figure>
+                  <figure>
+                    <img src="Proyectos%20reales/imagenes/web/IMG-8692-2.jpg" alt="Puerta y ventana de aluminio con paños de vidrio" loading="lazy" />
+                    <figcaption>Puerta y ventana de aluminio</figcaption>
+                  </figure>
+                  <figure>
+                    <img src="Proyectos%20reales/imagenes/web/IMG-8693-2.jpg" alt="Puerta de acabado oscuro con marco a medida" loading="lazy" />
+                    <figcaption>Puerta de acabado oscuro</figcaption>
+                  </figure>
+                  <figure>
+                    <img src="Proyectos%20reales/imagenes/web/IMG-8694-2.jpg" alt="Puerta de acabado oscuro vista desde el interior" loading="lazy" />
+                    <figcaption>Vista interior de una puerta</figcaption>
+                  </figure>
+                  <figure>
+                    <img src="Proyectos%20reales/imagenes/web/IMG-8828-2.jpg" alt="Puerta de vidrio con marco oscuro" loading="lazy" />
+                    <figcaption>Puerta de vidrio con marco oscuro</figcaption>
+                  </figure>
+                  <figure>
+                    <img src="Proyectos%20reales/imagenes/web/IMG-8924-3.jpg" alt="Puerta de acabado oscuro con manija metálica" loading="lazy" />
+                    <figcaption>Puerta con manija metálica</figcaption>
+                  </figure>
+                  <figure>
+                    <img src="Proyectos%20reales/imagenes/web/IMG-8926-3.jpg" alt="Vista frontal de una puerta con marco oscuro" loading="lazy" />
+                    <figcaption>Vista frontal de puerta</figcaption>
+                  </figure>
+                  <figure>
+                    <img src="Proyectos%20reales/imagenes/web/IMG-8930-2.jpg" alt="Puerta de acabado gris oscuro en un espacio interior" loading="lazy" />
+                    <figcaption>Puerta de acabado gris oscuro</figcaption>
+                  </figure>
+                </div>
+              </details>
+            </article>
+            <article class="project-card project-item" data-project-category="banos">
+              <figure class="project-card-photo">
+                <img src="Proyectos%20reales/imagenes/web/division-bano-10mm.jpg" alt="División de baño de vidrio templado" loading="lazy" />
+                <figcaption>División de baño de vidrio</figcaption>
+              </figure>
+              <details class="real-project-collection">
+                <summary>Ver foto adicional de baño</summary>
+                <div class="real-project-collection-grid">
+                  <figure class="project-original-thumbnail">
+                    <img src="Proyectos%20reales/imagenes/web/division-bano-adicional.jpg" alt="Foto adicional suministrada de una puerta de baño" loading="lazy" />
+                    <figcaption>Foto original de baja resolución</figcaption>
+                  </figure>
+                </div>
+              </details>
+            </article>
+            <article class="project-card project-item" data-project-category="acabados">
+              <figure class="project-card-photo">
+                <img src="Proyectos%20reales/imagenes/web/detalle-superficie.jpg" alt="Superficie clara con vetas marmoleadas" loading="lazy" />
+                <figcaption>Detalle de superficie clara</figcaption>
+              </figure>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="home-cta">
+        <div class="container home-cta-inner">
+          <div>
+            <p class="eyebrow eyebrow-light">Hablemos de tu proyecto</p>
+            <h2>Diseña una solución para tu espacio.</h2>
+          </div>
+          <a class="button button-white" href="cotizacion.html">Solicitar cotización</a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <a class="footer-brand" href="index.html" aria-label="Multiservicios Hedman, inicio">
+          <img src="Logo/Logo%20Hedman.webp" alt="" width="5130" height="2400" />
+          <span>Multiservicios Hedman<br /><small>Ventanas, puertas y muebles a medida</small></span>
+        </a>
+        <div class="footer-links">
+          <a href="index.html">Inicio</a>
+          <a href="servicios.html">Servicios</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="cotizacion.html">Cotización</a>
+          <a href="https://wa.me/50763173442" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a href="https://www.instagram.com/ventanas_puertas_hedman/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.facebook.com/search/top?q=Ventanas%20y%20Puertas%20Hedman" target="_blank" rel="noopener noreferrer">Facebook · Ventanas y Puertas Hedman</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <p>© <span id="current-year"></span> Multiservicios Hedman. Todos los derechos reservados.</p>
+          <a href="cotizacion.html">Solicita tu cotización</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -87,10 +87,39 @@
         </button>
         <div id="primary-menu" class="nav-menu">
           <a class="nav-link" href="index.html">Inicio</a>
-          <a class="nav-link" href="servicios.html">Servicios</a>
+          <div class="nav-dropdown">
+            <button
+              id="services-menu-toggle"
+              class="nav-link nav-dropdown-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="services-submenu"
+            >
+              Servicios <span aria-hidden="true">⌄</span>
+            </button>
+            <div id="services-submenu" class="nav-submenu" hidden>
+              <a class="nav-submenu-link" href="servicios.html#aluminio"
+                >Ventanas y puertas de aluminio</a
+              >
+              <a class="nav-submenu-link" href="servicios.html#banos"
+                >Puertas templadas y baños</a
+              >
+              <a class="nav-submenu-link" href="servicios.html#mobiliario"
+                >Cocinas y clósets</a
+              >
+              <a class="nav-submenu-link" href="servicios.html#servicio-herreria"
+                >Herrería y soldadura</a
+              >
+              <a class="nav-submenu-link" href="servicios.html#services-grid"
+                >Ver todos los servicios</a
+              >
+            </div>
+          </div>
+          <a class="nav-link" href="proyectos.html">Proyectos</a>
           <a class="nav-link" href="nosotros.html" aria-current="page"
             >Nosotros</a
           >
+          <a class="nav-link" href="cotizacion.html">Contacto</a>
           <a class="button button-primary nav-cta" href="cotizacion.html"
             >Solicitar cotización <span aria-hidden="true">↗</span></a
           >
@@ -114,11 +143,17 @@
       </section>
       <section class="about-section">
         <div class="container about-layout">
-          <div class="about-mark" aria-hidden="true">
-            <span>H</span>
-            <div class="mark-lines"><i></i><i></i><i></i></div>
-            <p>Experiencia<br />que construye</p>
-          </div>
+          <figure class="about-mark">
+            <img
+              src="Plantillas%20Web/recortes/nosotros-taller.jpg"
+              alt="Imagen de referencia de una persona trabajando con marcos en un taller"
+              loading="lazy"
+            />
+            <figcaption>
+              Imagen de la plantilla: no representa al equipo ni al taller de
+              Multiservicios Hedman.
+            </figcaption>
+          </figure>
           <div class="about-copy">
             <p class="eyebrow eyebrow-light">Quiénes somos</p>
             <h2>Un equipo que entiende cómo debe funcionar cada detalle.</h2>
@@ -151,7 +186,7 @@
           <div class="reasons-grid">
             <article class="reason-card">
               <span>01</span>
-              <h3>15 años de experiencia</h3>
+              <h3>15+ años de experiencia</h3>
               <p>
                 Conocimiento práctico en fabricación e instalación para resolver
                 cada proyecto con criterio.
@@ -182,6 +217,38 @@
               </p>
             </article>
           </div>
+        </div>
+      </section>
+      <section class="section process-section" aria-labelledby="method-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Nuestro método</p>
+            <h2 class="section-title" id="method-title">Tres pasos para completar tu proyecto</h2>
+          </div>
+          <ol class="process-grid">
+            <li>
+              <span>01</span>
+              <h3>Revisión del espacio</h3>
+              <p>Medidas, uso, configuración y acabados se revisan según el proyecto.</p>
+            </li>
+            <li>
+              <span>02</span>
+              <h3>Fabricación a medida</h3>
+              <p>La solución se prepara con perfiles, vidrio, herrajes o mobiliario adecuados.</p>
+            </li>
+            <li>
+              <span>03</span>
+              <h3>Instalación y ajustes</h3>
+              <p>Se coordina la instalación y se realizan los ajustes finales necesarios.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <section class="section" aria-label="Cobertura de proyectos">
+        <div class="container contact-band">
+          <p class="eyebrow">Cobertura de atención</p>
+          <h2>Ciudad de Panamá y Panamá Oeste</h2>
+          <p>Atendemos viviendas, apartamentos y comercios en estas zonas. Para otra ubicación, indícalo al solicitar cotización.</p>
         </div>
       </section>
       <section class="commitment-section">
@@ -223,7 +290,25 @@
         >
         <div class="footer-links">
           <a href="index.html">Inicio</a><a href="servicios.html">Servicios</a
-          ><a href="cotizacion.html">Cotización</a>
+          ><a href="proyectos.html">Proyectos</a
+          ><a href="cotizacion.html">Cotización</a
+          ><a
+            href="https://wa.me/50763173442"
+            target="_blank"
+            rel="noopener noreferrer"
+            >WhatsApp</a
+          ><a
+            href="https://www.instagram.com/ventanas_puertas_hedman/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram</a
+          >
+          <a
+            href="https://www.facebook.com/search/top?q=Ventanas%20y%20Puertas%20Hedman"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Facebook · Ventanas y Puertas Hedman</a
+          >
         </div>
       </div>
       <div class="footer-bottom">

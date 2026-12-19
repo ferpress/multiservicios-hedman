@@ -22,6 +22,7 @@ const quoteActions = document.querySelector("#quote-actions");
 const actionButtons = quoteActions
   ? [...quoteActions.querySelectorAll("[data-quote-action]")]
   : [];
+let quoteInProgress = false;
 
 function formData() {
   return new FormData(form);
@@ -382,8 +383,10 @@ function downloadPdf(pdfBase64, filename) {
 }
 
 async function processQuoteAction(mode) {
+  if (quoteInProgress) return;
   const project = validateProject();
   if (!project) return;
+  quoteInProgress = true;
 
   const fallbackLink = document.querySelector("#whatsapp-fallback-link");
   fallbackLink.hidden = true;
@@ -462,6 +465,7 @@ async function processQuoteAction(mode) {
     quoteError.hidden = false;
     quoteStatus.textContent = "";
   } finally {
+    quoteInProgress = false;
     actionButtons.forEach((button) => {
       button.disabled = false;
     });

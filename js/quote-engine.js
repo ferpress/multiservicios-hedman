@@ -6,11 +6,9 @@ export const serviceLabels = {
 };
 
 export const locationLabels = {
-  center: "Panamá Centro",
-  sanMiguelito: "San Miguelito / Brisas del Golf",
-  east: "Panamá Este / Tocumen",
-  west: "Panamá Oeste / Arraiján - Chorrera",
-  interior: "Interior / Otros",
+  center: "Ciudad de Panamá",
+  west: "Panamá Oeste",
+  other: "Otra zona / por confirmar",
 };
 
 export const frameColors = {

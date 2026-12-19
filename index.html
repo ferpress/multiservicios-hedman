@@ -159,8 +159,37 @@
         </button>
         <div id="primary-menu" class="nav-menu">
           <a class="nav-link" href="index.html" aria-current="page">Inicio</a>
-          <a class="nav-link" href="servicios.html">Servicios</a>
+          <div class="nav-dropdown">
+            <button
+              id="services-menu-toggle"
+              class="nav-link nav-dropdown-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="services-submenu"
+            >
+              Servicios <span aria-hidden="true">⌄</span>
+            </button>
+            <div id="services-submenu" class="nav-submenu" hidden>
+              <a class="nav-submenu-link" href="servicios.html#aluminio"
+                >Ventanas y puertas de aluminio</a
+              >
+              <a class="nav-submenu-link" href="servicios.html#banos"
+                >Puertas templadas y baños</a
+              >
+              <a class="nav-submenu-link" href="servicios.html#mobiliario"
+                >Cocinas y clósets</a
+              >
+              <a class="nav-submenu-link" href="servicios.html#servicio-herreria"
+                >Herrería y soldadura</a
+              >
+              <a class="nav-submenu-link" href="servicios.html#services-grid"
+                >Ver todos los servicios</a
+              >
+            </div>
+          </div>
+          <a class="nav-link" href="proyectos.html">Proyectos</a>
           <a class="nav-link" href="nosotros.html">Nosotros</a>
+          <a class="nav-link" href="cotizacion.html">Contacto</a>
           <a class="button button-primary nav-cta" href="cotizacion.html"
             >Solicitar cotización <span aria-hidden="true">↗</span></a
           >
@@ -176,20 +205,20 @@
               <span class="eyebrow-line"></span> Más de 15 años de experiencia
             </p>
             <h1>
-              Fabricación e instalación de
-              <span>ventanas, puertas y muebles a medida.</span>
+              Multiservicios
+              <span>Hedman</span>
             </h1>
             <p class="hero-description">
-              Calidad, experiencia y compromiso en cada proyecto. Diseñamos
-              soluciones en aluminio, vidrio y muebles personalizados para
-              transformar tus espacios.
+              Aluminio arquitectónico, vidrio templado y carpintería a medida
+              en Panamá. Diseñamos, fabricamos e instalamos soluciones para
+              proyectos residenciales y comerciales.
             </p>
             <div class="hero-actions">
               <a class="button button-primary" href="cotizacion.html"
                 >Solicita tu cotización <span aria-hidden="true">↗</span></a
               >
-              <a class="button button-outline" href="servicios.html"
-                >Explora nuestros servicios</a
+              <a class="button button-outline" href="proyectos.html"
+                >Ver proyectos</a
               >
             </div>
             <div class="hero-proof">
@@ -202,34 +231,32 @@
           </div>
           <div
             class="hero-visual"
-            aria-label="Ilustración de una ventana moderna de aluminio"
+            aria-label="Imagen referencial de interiores con ventanales de aluminio y vidrio"
           >
-            <div class="window-illustration" aria-hidden="true">
-              <div class="window-frame">
-                <div class="window-pane pane-one"></div>
-                <div class="window-pane pane-two"></div>
-                <div class="window-divider"></div>
-              </div>
-              <div class="window-shadow"></div>
-            </div>
-            <div class="visual-caption">
-              <span></span> Diseño · fabricación · instalación
-            </div>
+            <img
+              class="hero-project-image"
+              src="Plantillas%20Web/recortes/inicio-hero.jpg"
+              alt="Imagen de referencia de una sala con ventanales y puerta corrediza"
+              width="1211"
+              height="1010"
+              fetchpriority="high"
+            />
+            <span class="image-disclaimer">Imagen referencial de la plantilla</span>
           </div>
         </div>
         <div class="hero-bottom container">
-          <span>Viviendas</span><i></i><span>Apartamentos</span><i></i
-          ><span>Comercios</span><i></i><span>Proyectos residenciales</span>
+          <span>Ventanas de aluminio</span><i></i><span>Puertas de vidrio</span><i></i
+          ><span>Cocinas y clósets</span><i></i><span>Vidrio templado</span>
         </div>
       </section>
 
-      <section class="section services-section">
+      <section class="section services-section" id="servicios">
         <div class="container">
           <div class="section-heading">
             <p class="eyebrow">Soluciones para cada espacio</p>
-            <h2 class="section-title">¿Qué podemos hacer por ti?</h2>
+            <h2 class="section-title">Diseño, fabricación e instalación</h2>
             <p class="section-description">
-              Fabricación e instalación a medida, con atención en cada detalle.
+              Soluciones a medida para viviendas, apartamentos y comercios.
             </p>
           </div>
           <div
@@ -246,22 +273,46 @@
         </div>
       </section>
 
-      <section class="home-about">
-        <div class="container home-about-layout">
-          <div class="home-about-number">
-            <strong>15<span>+</span></strong>
-            <p>Años de experiencia<br />en cada proyecto</p>
-          </div>
-          <div class="home-about-copy">
-            <p class="eyebrow">Experiencia y confianza</p>
-            <h2>Soluciones hechas para tu espacio, no al revés.</h2>
-            <p>
-              Te acompañamos desde la toma de medidas hasta la instalación, con
-              materiales adecuados y acabados profesionales.
+      <section class="section projects-section" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Trabajos recientes</p>
+            <h2 class="section-title" id="projects-title">Proyectos realizados</h2>
+            <p class="section-description">
+              Revisa las fotografías propias de trabajos de aluminio, vidrio y acabados.
             </p>
-            <a class="text-link text-link-dark" href="nosotros.html"
-              >Conoce más sobre nosotros <span aria-hidden="true">→</span></a
+          </div>
+          <div class="project-preview-callout">
+            <p>
+              La galería completa distingue los trabajos reales de las imágenes
+              de referencia de las plantillas.
+            </p>
+            <a class="button button-outline" href="proyectos.html"
+              >Ver proyectos reales</a
             >
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq-section" aria-labelledby="faq-title">
+        <div class="container faq-layout">
+          <div>
+            <p class="eyebrow">Preguntas frecuentes</p>
+            <h2 class="section-title" id="faq-title">Antes de solicitar tu cotización</h2>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary>¿Puedo solicitar una cotización sin tener las medidas exactas?</summary>
+              <p>Sí. Puedes ingresar medidas aproximadas o indicar que necesitas ayuda con las medidas.</p>
+            </details>
+            <details>
+              <summary>¿Qué información debo enviar?</summary>
+              <p>El tipo de proyecto, las medidas disponibles, el acabado deseado, la ubicación y una referencia del espacio.</p>
+            </details>
+            <details>
+              <summary>¿El sitio entrega el precio final?</summary>
+              <p>El formulario prepara una solicitud técnica para revisión. El precio y las condiciones se confirman según el proyecto.</p>
+            </details>
           </div>
         </div>
       </section>
@@ -300,8 +351,26 @@
         </a>
         <div class="footer-links">
           <a href="servicios.html">Servicios</a
+          ><a href="proyectos.html">Proyectos</a
           ><a href="nosotros.html">Nosotros</a
-          ><a href="cotizacion.html">Cotización</a>
+          ><a href="cotizacion.html">Cotización</a
+          ><a
+            href="https://wa.me/50763173442"
+            target="_blank"
+            rel="noopener noreferrer"
+            >WhatsApp</a
+          ><a
+            href="https://www.instagram.com/ventanas_puertas_hedman/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram</a
+          >
+          <a
+            href="https://www.facebook.com/search/top?q=Ventanas%20y%20Puertas%20Hedman"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Facebook · Ventanas y Puertas Hedman</a
+          >
         </div>
       </div>
       <div class="footer-bottom">
