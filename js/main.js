@@ -10,10 +10,32 @@ function renderServices() {
     Number.isInteger(serviceLimit) && serviceLimit > 0
       ? services.slice(0, serviceLimit)
       : services;
+  const showImages = container.dataset.showImages === "true";
   const cards = visibleServices.map((service, index) => {
     const article = document.createElement("article");
     article.className = "service-card";
     article.id = service.id;
+
+    const hasVisual = showImages && Boolean(service.image);
+    const content = document.createElement("div");
+    content.className = "service-card-content";
+
+    if (hasVisual) {
+      const figure = document.createElement("figure");
+      figure.className = "service-card-image";
+
+      const image = document.createElement("img");
+      image.src = service.image;
+      image.alt = service.imageAlt;
+      image.loading = "lazy";
+
+      const caption = document.createElement("figcaption");
+      caption.textContent = "Imagen referencial de la plantilla";
+
+      figure.append(image, caption);
+      article.append(figure);
+      article.classList.add("service-card--visual");
+    }
 
     const number = document.createElement("span");
     number.className = "service-number";
@@ -37,7 +59,9 @@ function renderServices() {
     link.href = `cotizacion.html?servicio=${encodeURIComponent(service.name)}`;
     link.innerHTML = 'Solicitar cotización <span aria-hidden="true">→</span>';
 
-    article.append(number, title, description, details, link);
+    const cardContent = hasVisual ? content : article;
+    cardContent.append(number, title, description, details, link);
+    if (hasVisual) article.append(content);
     return article;
   });
 

@@ -9,6 +9,8 @@ export const services = [
     name: "Ventanas de aluminio y vidrio",
     description:
       "Fabricación e instalación de ventanas a medida para cada espacio.",
+    image: "Plantillas%20Web/recortes/servicios-ventanas.jpg",
+    imageAlt: "Ventana de aluminio instalada en un espacio residencial",
     details: [
       "Ventanas corredizas de dos, tres o cuatro hojas.",
       "Ventanas de aluminio tipo Europa.",
@@ -22,6 +24,8 @@ export const services = [
     name: "Puertas de aluminio y vidrio",
     description:
       "Puertas funcionales y resistentes para viviendas, terrazas y comercios.",
+    image: "Plantillas%20Web/recortes/servicios-puertas-templadas.jpg",
+    imageAlt: "Puerta de vidrio en un espacio interior",
     details: [
       "Puertas corredizas de aluminio de dos, tres o cuatro paños.",
       "Puertas de vidrio templado.",
@@ -33,6 +37,8 @@ export const services = [
     id: "servicio-banos",
     name: "Puertas y divisiones de baño",
     description: "Soluciones de vidrio y herrajes para duchas y baños.",
+    image: "Plantillas%20Web/recortes/servicios-banos.jpg",
+    imageAlt: "División de vidrio instalada en un baño",
     details: [
       "Puertas de baño de vidrio templado, corredizas o con herrajes.",
       "Paños fijos de vidrio y accesorios de ferretería.",

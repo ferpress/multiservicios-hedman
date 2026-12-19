@@ -250,7 +250,10 @@
         </div>
       </section>
 
-      <section class="section services-section" id="servicios">
+      <section
+        class="section services-section home-template-section"
+        id="servicios"
+      >
         <div class="container">
           <div class="section-heading">
             <p class="eyebrow">Soluciones para cada espacio</p>
@@ -263,6 +266,7 @@
             id="services-grid"
             class="services-grid service-preview"
             data-service-limit="3"
+            data-show-images="true"
             aria-live="polite"
           ></div>
           <div class="section-action">
@@ -273,35 +277,90 @@
         </div>
       </section>
 
-      <section class="section projects-section" aria-labelledby="projects-title">
+      <section
+        class="section projects-section home-template-section"
+        aria-labelledby="projects-title"
+      >
         <div class="container">
           <div class="section-heading">
-            <p class="eyebrow">Trabajos recientes</p>
+            <p class="eyebrow">Proyectos y referencias</p>
             <h2 class="section-title" id="projects-title">Proyectos realizados</h2>
             <p class="section-description">
-              Revisa las fotografías propias de trabajos de aluminio, vidrio y acabados.
+              Fotografías reales y referencias visuales, identificadas por separado.
             </p>
           </div>
-          <div class="project-preview-callout">
-            <p>
-              La galería completa distingue los trabajos reales de las imágenes
-              de referencia de las plantillas.
-            </p>
+          <div class="home-project-grid">
+            <article class="home-project-card">
+              <figure class="home-project-photo">
+                <img
+                  src="Proyectos%20reales/imagenes/web/puerta-europa-4-hojas.jpg"
+                  alt="Puerta corrediza de aluminio y vidrio de cuatro hojas"
+                  loading="lazy"
+                />
+                <figcaption class="home-project-badge">Trabajo real</figcaption>
+              </figure>
+              <div class="home-project-copy">
+                <h3>Puerta corrediza de cuatro hojas</h3>
+                <p>Puerta de aluminio y vidrio tipo Europa.</p>
+                <a class="home-project-link" href="proyectos.html"
+                  >Ver proyecto <span aria-hidden="true">→</span></a
+                >
+              </div>
+            </article>
+            <article class="home-project-card">
+              <figure class="home-project-photo">
+                <img
+                  src="Proyectos%20reales/imagenes/web/division-bano-10mm.jpg"
+                  alt="División de baño de vidrio templado"
+                  loading="lazy"
+                />
+                <figcaption class="home-project-badge">Trabajo real</figcaption>
+              </figure>
+              <div class="home-project-copy">
+                <h3>División de baño en vidrio</h3>
+                <p>Configuración de vidrio templado para baño.</p>
+                <a class="home-project-link" href="proyectos.html"
+                  >Ver proyecto <span aria-hidden="true">→</span></a
+                >
+              </div>
+            </article>
+            <article class="home-project-card">
+              <figure class="home-project-photo">
+                <img
+                  src="Plantillas%20Web/recortes/portafolio-cocina.jpg"
+                  alt="Cocina con muebles de madera y tonos oscuros"
+                  loading="lazy"
+                />
+                <figcaption class="home-project-badge">Referencia</figcaption>
+              </figure>
+              <div class="home-project-copy">
+                <h3>Mobiliario y cocina a medida</h3>
+                <p>Imagen de referencia de mobiliario de cocina.</p>
+                <a class="home-project-link" href="servicios.html#mobiliario"
+                  >Ver servicio <span aria-hidden="true">→</span></a
+                >
+              </div>
+            </article>
+          </div>
+          <div class="section-action">
             <a class="button button-outline" href="proyectos.html"
-              >Ver proyectos reales</a
+              >Ver todos los proyectos <span aria-hidden="true">→</span></a
             >
           </div>
         </div>
       </section>
 
-      <section class="section faq-section" aria-labelledby="faq-title">
+      <section
+        class="section faq-section home-template-section"
+        aria-labelledby="faq-title"
+      >
         <div class="container faq-layout">
           <div>
             <p class="eyebrow">Preguntas frecuentes</p>
             <h2 class="section-title" id="faq-title">Antes de solicitar tu cotización</h2>
           </div>
           <div class="faq-list">
-            <details>
+            <details open>
               <summary>¿Puedo solicitar una cotización sin tener las medidas exactas?</summary>
               <p>Sí. Puedes ingresar medidas aproximadas o indicar que necesitas ayuda con las medidas.</p>
             </details>
@@ -313,15 +372,20 @@
               <summary>¿El sitio entrega el precio final?</summary>
               <p>El formulario prepara una solicitud técnica para revisión. El precio y las condiciones se confirman según el proyecto.</p>
             </details>
+            <details>
+              <summary>¿En qué zonas trabajan?</summary>
+              <p>Atendemos en Ciudad de Panamá y Panamá Oeste. Para otras áreas, consúltanos por WhatsApp.</p>
+            </details>
           </div>
         </div>
       </section>
 
-      <section class="home-cta">
+      <section class="home-cta home-template-cta">
         <div class="container home-cta-inner">
           <div>
             <p class="eyebrow eyebrow-light">Hablemos de tu proyecto</p>
-            <h2>Transforma tus espacios con Multiservicios Hedman.</h2>
+            <h2>Cuéntanos qué necesitas para tu espacio.</h2>
+            <p>Solicita una cotización con los detalles de tu proyecto.</p>
           </div>
           <a class="button button-white" href="cotizacion.html"
             >Solicitar cotización <span aria-hidden="true">↗</span></a
@@ -330,55 +394,49 @@
       </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="container footer-main">
-        <a
-          class="footer-brand"
-          href="index.html"
-          aria-label="Multiservicios Hedman, inicio"
-        >
-          <img
-            src="Logo/Logo%20Hedman.webp"
-            alt=""
-            width="5130"
-            height="2400"
-          />
-          <span
-            >Multiservicios Hedman<br /><small
-              >Ventanas, puertas y muebles a medida</small
-            ></span
-          >
-        </a>
-        <div class="footer-links">
-          <a href="servicios.html">Servicios</a
-          ><a href="proyectos.html">Proyectos</a
-          ><a href="nosotros.html">Nosotros</a
-          ><a href="cotizacion.html">Cotización</a
-          ><a
-            href="https://wa.me/50763173442"
-            target="_blank"
-            rel="noopener noreferrer"
-            >WhatsApp</a
-          ><a
-            href="https://www.instagram.com/ventanas_puertas_hedman/"
-            target="_blank"
-            rel="noopener noreferrer"
-            >Instagram</a
-          >
-          <a
-            href="https://www.facebook.com/search/top?q=Ventanas%20y%20Puertas%20Hedman"
-            target="_blank"
-            rel="noopener noreferrer"
-            >Facebook · Ventanas y Puertas Hedman</a
-          >
+    <footer class="site-footer home-footer">
+      <div class="container home-footer-grid">
+        <div class="home-footer-brand">
+          <a href="index.html" aria-label="Multiservicios Hedman, inicio">
+            <img
+              src="Logo/Logo%20Hedman.webp"
+              alt="Logo de Multiservicios Hedman"
+              width="5130"
+              height="2400"
+            />
+          </a>
+          <p>Ventanas, puertas de vidrio y muebles a medida en Panamá.</p>
+          <p><strong>15+ años de experiencia</strong></p>
+        </div>
+        <nav class="home-footer-column" aria-label="Servicios">
+          <h2>Servicios</h2>
+          <a href="servicios.html#aluminio">Ventanas de aluminio</a>
+          <a href="servicios.html#aluminio">Puertas de aluminio y vidrio</a>
+          <a href="servicios.html#banos">Divisiones de baño</a>
+          <a href="servicios.html#mobiliario">Muebles de cocina</a>
+          <a href="servicios.html#servicio-herreria">Herrería y soldadura</a>
+        </nav>
+        <nav class="home-footer-column" aria-label="Empresa">
+          <h2>Empresa</h2>
+          <a href="index.html">Inicio</a>
+          <a href="servicios.html">Servicios</a>
+          <a href="proyectos.html">Proyectos</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="cotizacion.html">Cotización</a>
+          <a href="index.html#faq-title">Preguntas frecuentes</a>
+        </nav>
+        <div class="home-footer-column home-footer-contact">
+          <h2>Contacto</h2>
+          <a href="tel:+50763173442">+507 6317-3442</a>
+          <a href="https://wa.me/50763173442" target="_blank" rel="noopener noreferrer">WhatsApp directo</a>
+          <a href="https://www.instagram.com/ventanas_puertas_hedman/" target="_blank" rel="noopener noreferrer">Instagram · @ventanas_puertas_hedman</a>
+          <a href="https://www.facebook.com/search/top?q=Ventanas%20y%20Puertas%20Hedman" target="_blank" rel="noopener noreferrer">Facebook · Ventanas y Puertas Hedman</a>
+          <p>Ciudad de Panamá y Panamá Oeste</p>
         </div>
       </div>
       <div class="footer-bottom">
         <div class="container">
-          <p>
-            © <span id="current-year"></span> Multiservicios Hedman. Todos los
-            derechos reservados.
-          </p>
+          <p>© <span id="current-year"></span> Multiservicios Hedman. Todos los derechos reservados.</p>
           <a href="cotizacion.html">Solicita tu cotización</a>
         </div>
       </div>

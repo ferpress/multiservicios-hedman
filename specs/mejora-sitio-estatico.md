@@ -19,7 +19,12 @@ arquitectura de HTML, CSS y JavaScript ni depender de un framework.
 ## Inicio
 
 - Presentar las cinco líneas principales con igual peso visual.
-- Mostrar una galería breve de trabajos reales y un proceso comercial sencillo.
+- Mantener intactos la cabecera y el hero existentes.
+- Desde “Soluciones para cada espacio”, seguir la composición de las capturas
+  `Plantillas Web/Inicio/`, con tarjetas fotográficas y una galería de proyectos.
+- Identificar claramente las imágenes de plantilla como referencias y separar
+  estas de las fotografías reales entregadas para proyectos.
+- Usar el logo original y únicamente datos comerciales confirmados en el pie.
 - Añadir preguntas frecuentes basadas en el funcionamiento real del cotizador.
 - Mantener navegación por teclado, semántica y la acción principal de
   cotización.
