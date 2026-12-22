@@ -9,7 +9,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const homeHtml = readFileSync(path.join(root, "index.html"), "utf8");
 const mainJs = readFileSync(path.join(root, "js", "main.js"), "utf8");
 
-test("homepage keeps its hero and enables reference photos only for its service preview", () => {
+test("homepage keeps its hero and enables illustrative photos only for its service preview", () => {
   const heroPosition = homeHtml.indexOf('class="hero-section"');
   const servicePosition = homeHtml.indexOf('id="servicios"');
 
@@ -19,8 +19,8 @@ test("homepage keeps its hero and enables reference photos only for its service 
   assert.match(homeHtml, /data-show-images="true"/);
   assert.match(
     mainJs,
-    /Imagen referencial de la plantilla/,
-    "service photos are visibly labelled as template references",
+    /Imagen ilustrativa/,
+    "service photos are visibly labelled as illustrative images",
   );
 
   for (const service of services.slice(0, 3)) {
@@ -33,7 +33,7 @@ test("homepage keeps its hero and enables reference photos only for its service 
   }
 });
 
-test("homepage project cards separate real customer photos from template references", () => {
+test("homepage project cards separate real customer photos from illustrative templates", () => {
   const projectGrid = homeHtml.match(
     /<div class="home-project-grid">([\s\S]*?)<\/div>\s*<div class="section-action">/,
   );

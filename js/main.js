@@ -30,7 +30,7 @@ function renderServices() {
       image.loading = "lazy";
 
       const caption = document.createElement("figcaption");
-      caption.textContent = "Imagen referencial de la plantilla";
+      caption.textContent = "Imagen ilustrativa";
 
       figure.append(image, caption);
       article.append(figure);

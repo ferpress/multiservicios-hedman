@@ -31,7 +31,7 @@ test("the real-project gallery includes every supplied web-ready photo", () => {
   assert.doesNotMatch(projectHtml, /Plantillas%20Web|Plantillas Web/);
 });
 
-test("template references appear in Services and are labelled as references", () => {
+test("template images appear in Services and are labelled as illustrative", () => {
   const galleryMatch = servicesHtml.match(
     /<section class="section template-reference-section"[\s\S]*?<\/section>/,
   );
