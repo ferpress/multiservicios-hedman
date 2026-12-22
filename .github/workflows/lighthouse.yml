@@ -24,5 +24,6 @@ jobs:
             http://localhost:4173/
             http://localhost:4173/servicios.html
             http://localhost:4173/nosotros.html
+            http://localhost:4173/proyectos.html
             http://localhost:4173/cotizacion.html
           uploadArtifacts: true

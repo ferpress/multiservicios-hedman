@@ -1,6 +1,6 @@
 # Arquitectura
 
-El proyecto es una web comercial estática compuesta por cuatro documentos HTML
+El proyecto es una web comercial estática compuesta por cinco documentos HTML
 y recursos comunes.
 
 ## Responsabilidades
@@ -8,6 +8,7 @@ y recursos comunes.
 - `index.html`: posicionamiento comercial y entrada al catálogo.
 - `servicios.html`: catálogo completo.
 - `nosotros.html`: confianza y propuesta de valor.
+- `proyectos.html`: galería separada de trabajos reales y referencias visuales.
 - `cotizacion.html`: captura de datos y acciones de envío/PDF.
 - `css/styles.css`: diseño y componentes visuales comunes.
 - `js/data.js`: nombre comercial, WhatsApp y catálogo.
@@ -22,8 +23,14 @@ y recursos comunes.
 - `seller-local/sales-engine.js`: cálculo de totales internos a partir de los
   precios digitados por ventas.
 - `.github/workflows/deploy-pages.yml`: publica explícitamente solo los
-  archivos del sitio; excluye la herramienta local, el backend y los archivos
-  internos.
+  cinco documentos públicos, los recursos comunes y las imágenes optimizadas;
+  excluye la herramienta local, el backend y los archivos internos.
+- `backend-python/`: API independiente, con implementación y pruebas propias;
+  no participa en el flujo público de GitHub Pages, que usa Apps Script.
+- `Plantillas Web/recortes/`: referencias visuales mostradas con etiquetas
+  para distinguirlas de los proyectos ejecutados.
+- `Proyectos reales/imagenes/web/`: copias web optimizadas de las fotos reales;
+  conserva los originales como material fuente.
 
 ## Flujo de cotización
 

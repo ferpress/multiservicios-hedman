@@ -33,14 +33,18 @@ Abrir `http://localhost:8080`.
 index.html             Página principal
 servicios.html         Catálogo de servicios
 nosotros.html          Información empresarial
+proyectos.html         Galería de trabajos reales y referencias
 cotizacion.html        Formulario de cotización
 css/styles.css         Estilos comunes
 js/data.js             Datos comerciales y catálogo
 js/main.js             Renderizado de servicios y menú
 js/cotizador.js        Formulario, resumen técnico, PDF y WhatsApp
 js/quote-engine.js     Conversión de medidas y mensajes de solicitud
-js/apps-script-client.js Integración del endpoint y respuesta de PDF
+js/apps-script-client.js Cliente del endpoint de cotización
+Plantillas Web/recortes/ Imágenes de referencia usadas en el sitio
+Proyectos reales/imagenes/web/ Copias web optimizadas de proyectos reales
 seller-local/          Herramienta local de precios y PDF (no se publica)
+backend-python/        API independiente, no incluida en Pages
 tests/                 Pruebas automatizadas
 scripts/               Validaciones locales
 docs/                  Arquitectura y gobernanza
@@ -94,6 +98,8 @@ GitHub Pages publica una lista explícita de archivos públicos y excluye
 `seller-local/`, `backend-python/`, la plantilla y la configuración interna.
 Esta exclusión no oculta el código fuente del repositorio si este es público;
 no guardes tarifas comerciales reales ni datos de clientes en el repositorio.
+La publicación incluye las cinco páginas públicas y únicamente las imágenes
+optimizadas requeridas por `servicios.html`, `index.html` y `proyectos.html`.
 
 ## Instalación y desarrollo
 

@@ -4,7 +4,7 @@ Sitio comercial estático en español para presentar servicios y generar cotizac
 
 ## Stack y estructura
 - HTML, CSS y JavaScript puros; no añadir framework sin aprobación.
-- `index.html`, `servicios.html`, `nosotros.html` y `cotizacion.html` son las páginas públicas.
+- `index.html`, `servicios.html`, `nosotros.html`, `proyectos.html` y `cotizacion.html` son las páginas públicas.
 - `js/data.js` contiene datos comerciales; `js/main.js` controla UI común; `js/cotizador.js` gestiona WhatsApp.
 - Mantener la página funcional desde un servidor local.
 
@@ -27,6 +27,6 @@ Sitio comercial estático en español para presentar servicios y generar cotizac
 - Nunca: guardar tokens, credenciales o códigos de recuperación; eliminar archivos sensibles sin revocarlos antes.
 
 ## Verificación
-- Comprobar las cuatro páginas y el flujo de cotización.
+- Comprobar las cinco páginas y el flujo de cotización.
 - Ejecutar tests, lint, formato y enlaces.
 - Revisar consola, móvil y Lighthouse.
